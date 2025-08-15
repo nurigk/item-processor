@@ -50,7 +50,7 @@ npm start
 
 ## Usage
 The backend provides an API endpoint that accepts text file and returns structured data. The frontend provides a interface for submitting text files and viewing the structured results.
-![Alt text](relative%20path/assets/sample.png?raw=true "Sample")
+![Alt text](assets/sample.png?raw=true "Sample")
 
 The following Example input will return the Result which is more structured and database friendly.
 
